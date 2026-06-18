@@ -1,0 +1,13 @@
+
+STOCK ANALYSIS REPORT
+=====================
+
+Stock: INFY.NS
+
+Date: 2026-06-17 19:06:21.215603
+
+Latest Close Price: 1157.70
+
+Latest MA20: 1154.77
+
+Signal: BUY
